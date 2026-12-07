@@ -1,1 +1,0 @@
-/home/xtron/ydlidar_ws/src/ydlidar_ros2/startup/initenv.sh

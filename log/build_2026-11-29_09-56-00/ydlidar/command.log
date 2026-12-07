@@ -1,4 +1,0 @@
-Invoking command in '/home/xtron/ydlidar_ws/build/ydlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xtron/ydlidar_ws/build/ydlidar -- -j6 -l6
-Invoked command in '/home/xtron/ydlidar_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xtron/ydlidar_ws/build/ydlidar -- -j6 -l6
-Invoking command in '/home/xtron/ydlidar_ws/build/ydlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xtron/ydlidar_ws/build/ydlidar
-Invoked command in '/home/xtron/ydlidar_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xtron/ydlidar_ws/build/ydlidar
